@@ -1,48 +1,54 @@
 .card{
+    border-width: 2px;
     border-style: solid;
-    border-radius: 40px;
-    text-align: center;
-    border-color: black;
-    border-width: 1px;
-    overflow: hidden;
     width: 350px;
+    border-color: black;
+    text-align: center;
+    border-radius:30px;
+    overflow: hidden;
     margin-left: auto;
     margin-right: auto;
     margin-top: 100px;
-
-
-
-
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
     
+
+
 }
-.card:hover
-{
-    transform: translateY(-10px);
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
-}
-.p1:hover{
-    color: crimson;
-    
-}
-.card img
-{
+.card img{
     width: 100%;
+}
+
+.card button{
+     border-radius:  20px;
+     width: 200px;
+     height: 50px;
+     margin: 5px;
+     cursor: pointer;
+
+}
+.card button:hover{
+    background-color: burlywood;
+}
+
+.navbar{
+    border : 2px solid black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    background-color: burlywood;
+
+}
+
+.navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 15px
+}
+
+.navbar a:hover{
+    background-color: rgb(177,132,72);
     
 }
-.card button{
-    margin: 3px;
-    margin-right: auto;
-    margin-bottom: 5px;
-    border-radius: 15px;
-    width: 70%;
-    height: 40px;
-    color: rgb(0, 0, 0);
-    background-color: rgb(191, 194, 195);
-    border-width: 1px;
-}
-.card button:hover{ 
-    background-color: rgb(233, 194, 111);
-    color: black;
-    border-width: 1px;
+
+body{
+    margin: 0px;
 }
